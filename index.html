@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yojana Saathi – Government Scheme Awareness</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700;800&family=Noto+Sans+Devanagari:wght@400;700;800&family=Noto+Sans+Kannada:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7ef;--card:#fff;--ink:#1c2340;--mut:#555d7a;--pri:#1f7a3d;--onpri:#fff;--hi:#f2b705;--line:#d9dfc9;--warn:#fff1c2;--warnink:#4a3600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141a2e;--card:#1e2640;--ink:#eef1fb;--mut:#aab2d0;--pri:#5fcf84;--onpri:#0c2415;--hi:#f2b705;--line:#33405f;--warn:#3a3112;--warnink:#ffe9a0}}
+:root[data-theme="dark"]{--bg:#141a2e;--card:#1e2640;--ink:#eef1fb;--mut:#aab2d0;--pri:#5fcf84;--onpri:#0c2415;--hi:#f2b705;--line:#33405f;--warn:#3a3112;--warnink:#ffe9a0}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Noto Sans","Noto Sans Devanagari","Noto Sans Kannada",system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header{background:var(--ink);color:#fff;border-radius:0 0 28px 28px;padding:20px 16px 26px}
+header .wrap{padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.25rem}
+.langs{display:flex;gap:6px}
+.langs button{border:2px solid #fff6;background:transparent;color:#fff;border-radius:999px;padding:6px 14px;min-height:44px}
+.langs button[aria-pressed=true]{background:var(--hi);border-color:var(--hi);color:#1c2340;font-weight:700}
+h1{font-size:clamp(1.7rem,6vw,2.5rem);line-height:1.2;margin:18px 0 6px;font-weight:800}
+.sub{margin:0;color:#dfe5ff}
+.scam{background:var(--warn);color:var(--warnink);border-left:8px solid var(--hi);border-radius:12px;padding:12px 14px;margin:16px 0;font-weight:700}
+h2{font-size:1.2rem;margin:20px 0 10px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.chip{display:flex;align-items:center;gap:10px;background:var(--card);border:3px solid var(--line);border-radius:16px;padding:12px;min-height:64px;text-align:left;font-weight:700}
+.chip span{font-size:1.8rem}
+.chip[aria-pressed=true]{border-color:var(--pri);background:var(--pri);color:var(--onpri)}
+.count{margin:22px 0 8px;font-weight:800;font-size:1.3rem}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;margin:0 0 14px;overflow:hidden}
+.head{width:100%;display:flex;gap:14px;align-items:center;background:none;border:0;padding:16px;text-align:left}
+.ic{flex:none;width:56px;height:56px;border-radius:50%;background:var(--hi);display:grid;place-items:center;font-size:1.9rem}
+.nm{font-weight:800;font-size:1.15rem;line-height:1.3}
+.bn{color:var(--mut);font-size:1rem}
+.body{padding:0 16px 16px;border-top:2px dashed var(--line)}
+.body h3{margin:14px 0 6px;font-size:1.05rem}
+.doc{display:flex;gap:12px;align-items:center;min-height:48px;padding:6px 0;cursor:pointer}
+.doc input{width:26px;height:26px;accent-color:var(--pri)}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0}
+.bar i{display:block;height:100%;background:var(--pri);transition:width .3s}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{border:0;border-radius:14px;padding:12px 18px;min-height:52px;font-weight:700;background:var(--pri);color:var(--onpri);text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.btn.alt{background:transparent;border:2px solid var(--pri);color:var(--pri)}
+.foot{color:var(--mut);font-size:.9rem;text-align:center;margin:26px 0}
+#gate{position:fixed;inset:0;background:var(--ink);color:#fff;z-index:9;display:flex;flex-direction:column;justify-content:center;padding:24px;gap:14px;overflow:auto}
+#gate h1{text-align:center}
+#gate button{border:0;border-radius:22px;background:#fff;color:#1c2340;font-size:2rem;font-weight:800;min-height:96px}
+#gate button:nth-of-type(1){background:var(--hi)}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:14px;font-weight:700;z-index:10;max-width:90%;text-align:center}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="gate" role="dialog" aria-modal="true" aria-label="Language">
+  <h1>🌾 Choose your language<br>अपनी भाषा चुनें<br>ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆರಿಸಿ</h1>
+  <button onclick="setLg('hi')">हिन्दी</button>
+  <button onclick="setLg('kn')">ಕನ್ನಡ</button>
+  <button onclick="setLg('en')">English</button>
+</div>
+
+<header><div class="wrap">
+  <div class="top"><div class="logo">🌾 <span id="logo"></span></div><div class="langs" id="langs"></div></div>
+  <h1 id="h1"></h1><p class="sub" id="sub"></p>
+</div></header>
+
+<main class="wrap">
+  <div class="scam" id="scam" role="note"></div>
+  <h2 id="who"></h2>
+  <div class="chips" id="chips"></div>
+  <div class="count" id="count" aria-live="polite"></div>
+  <div id="list"></div>
+  <p class="foot" id="foot"></p>
+  <div class="toast hide" id="toast" role="status"></div>
+</main>
+
+<script>
+var LN={en:"English",hi:"हिन्दी",kn:"ಕನ್ನಡ"},VL={en:"en-IN",hi:"hi-IN",kn:"kn-IN"},LI={en:0,hi:1,kn:2};
+var T={
+logo:["Yojana Saathi","योजना साथी","ಯೋಜನಾ ಸಾಥಿ"],
+h1:["Government schemes made for you","आपके लिए सरकारी योजनाएँ","ನಿಮಗಾಗಿ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳು"],
+sub:["Find what you can get. Free and simple.","जानिए आपको क्या मिल सकता है। मुफ़्त और आसान।","ನಿಮಗೆ ಏನು ಸಿಗಬಹುದು ಎಂದು ತಿಳಿಯಿರಿ. ಉಚಿತ ಮತ್ತು ಸುಲಭ."],
+scam:["⚠ Applying is FREE. Never pay any agent or middleman.","⚠ आवेदन बिल्कुल मुफ़्त है। किसी एजेंट या बिचौलिए को पैसे न दें।","⚠ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಉಚಿತ. ಯಾವುದೇ ಏಜೆಂಟ್ ಅಥವಾ ದಲ್ಲಾಳಿಗೆ ಹಣ ನೀಡಬೇಡಿ."],
+who:["Tap what describes you","जो आप पर लागू हो उसे दबाएँ","ನಿಮಗೆ ಹೊಂದುವುದನ್ನು ಒತ್ತಿ"],
+found:["schemes for you","आपके लिए योजनाएँ","ನಿಮಗಾಗಿ ಯೋಜನೆಗಳು"],
+listen:["Listen","सुनें","ಆಲಿಸಿ"],
+copy:["Copy & share","कॉपी व शेयर","ನಕಲಿಸಿ ಹಂಚಿ"],
+copied:["Copied! Paste it in any app.","कॉपी हो गया! किसी भी ऐप में पेस्ट करें।","ನಕಲಾಗಿದೆ! ಯಾವುದೇ ಆಪ್‌ನಲ್ಲಿ ಅಂಟಿಸಿ."],
+docs:["Documents to carry","साथ ले जाने वाले दस्तावेज़","ಒಯ್ಯಬೇಕಾದ ದಾಖಲೆಗಳು"],
+ready:["ready","तैयार","ಸಿದ್ಧ"],
+where:["Where to apply","कहाँ आवेदन करें","ಎಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಬೇಕು"],
+wtxt:["Nearest Common Service Centre (CSC), Gram Panchayat office, or the official website.","नज़दीकी कॉमन सर्विस सेंटर (CSC), ग्राम पंचायत कार्यालय या आधिकारिक वेबसाइट।","ಹತ್ತಿರದ ಕಾಮನ್ ಸರ್ವಿಸ್ ಸೆಂಟರ್ (CSC), ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಚೇರಿ ಅಥವಾ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್."],
+site:["Official website","आधिकारिक वेबसाइट","ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್"],
+foot:["Details can change. Confirm at the official site or your Gram Panchayat.","विवरण बदल सकते हैं। आधिकारिक साइट या ग्राम पंचायत से पुष्टि करें।","ವಿವರಗಳು ಬದಲಾಗಬಹುದು. ಅಧಿಕೃತ ಸೈಟ್ ಅಥವಾ ಗ್ರಾಮ ಪಂಚಾಯಿತಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ."]
+};
+var TAGS=[
+["farmer","🌾",["Farmer","किसान","ರೈತ"]],
+["woman","👩",["Woman","महिला","ಮಹಿಳೆ"]],
+["girl","👧",["Girl child","बेटी","ಹೆಣ್ಣು ಮಗು"]],
+["house","🏠",["Need a house","घर चाहिए","ಮನೆ ಬೇಕು"]],
+["labour","⛏️",["Labour work","मज़दूरी","ಕೂಲಿ ಕೆಲಸ"]],
+["business","🏪",["Small business","छोटा व्यापार","ಸಣ್ಣ ವ್ಯಾಪಾರ"]],
+["health","🏥",["Health","स्वास्थ्य","ಆರೋಗ್ಯ"]],
+["student","🎓",["Student","विद्यार्थी","ವಿದ್ಯಾರ್ಥಿ"]],
+["youth","💼",["Youth & jobs","युवा व रोज़गार","ಯುವಕರು ಮತ್ತು ಉದ್ಯೋಗ"]],
+["senior","👴",["Senior citizen","बुज़ुर्ग","ಹಿರಿಯ ನಾಗರಿಕ"]],
+["disabled","♿",["Disability","दिव्यांग","ದಿವ್ಯಾಂಗ"]],
+["mother","🤰",["Mother-to-be","गर्भवती माँ","ಗರ್ಭಿಣಿ ತಾಯಿ"]],
+["money","💰",["Bank & savings","बैंक व बचत","ಬ್ಯಾಂಕ್ ಮತ್ತು ಉಳಿತಾಯ"]]
+];
+var D={
+aadhaar:["Aadhaar card","आधार कार्ड","ಆಧಾರ್ ಕಾರ್ಡ್"],
+bank:["Bank passbook","बैंक पासबुक","ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್"],
+land:["Land record","भूमि रिकॉर्ड","ಜಮೀನು ದಾಖಲೆ (ಪಹಣಿ)"],
+ration:["Ration card","राशन कार्ड","ರೇಷನ್ ಕಾರ್ಡ್"],
+photo:["Passport photo","पासपोर्ट फोटो","ಪಾಸ್‌ಪೋರ್ಟ್ ಫೋಟೋ"],
+birth:["Girl’s birth certificate","बेटी का जन्म प्रमाणपत्र","ಮಗುವಿನ ಜನನ ಪ್ರಮಾಣಪತ್ರ"],
+marks:["Marks card","अंकपत्र","ಅಂಕಪಟ್ಟಿ"],
+income:["Income certificate","आय प्रमाणपत्र","ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ"],
+udid:["Disability certificate / UDID","दिव्यांग प्रमाणपत्र / UDID","ದಿವ್ಯಾಂಗ ಪ್ರಮಾಣಪತ್ರ / UDID"]
+};
+var S=[
+{id:"pmk",ic:"🌾",tags:["farmer"],n:["PM-KISAN","पीएम-किसान","ಪಿಎಂ-ಕಿಸಾನ್"],b:["₹6,000 a year in 3 instalments for farmer families","₹6,000 प्रति वर्ष, 3 किस्तों में, किसान परिवारों को","ವರ್ಷಕ್ಕೆ ₹6,000, 3 ಕಂತುಗಳಲ್ಲಿ, ರೈತ ಕುಟುಂಬಗಳಿಗೆ"],d:["aadhaar","bank","land"],u:"https://pmkisan.gov.in"},
+{id:"fasal",ic:"☔",tags:["farmer"],n:["PM Fasal Bima Yojana","पीएम फसल बीमा योजना","ಪಿಎಂ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ"],b:["Crop insurance against drought, flood and pests","सूखा, बाढ़ और कीट से फसल का बीमा","ಬರ, ಪ್ರವಾಹ ಮತ್ತು ಕೀಟಗಳಿಂದ ಬೆಳೆ ವಿಮೆ"],d:["aadhaar","bank","land"],u:"https://pmfby.gov.in"},
+{id:"pmjay",ic:"🏥",tags:["health"],n:["Ayushman Bharat (PM-JAY)","आयुष्मान भारत (पीएम-जेएवाई)","ಆಯುಷ್ಮಾನ್ ಭಾರತ್ (ಪಿಎಂ-ಜೆಎವೈ)"],b:["Free hospital treatment up to ₹5 lakh per family per year","परिवार को प्रति वर्ष ₹5 लाख तक मुफ़्त अस्पताल इलाज","ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ಉಚಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ"],d:["aadhaar","ration"],u:"https://pmjay.gov.in"},
+{id:"pmay",ic:"🏠",tags:["house"],n:["PM Awas Yojana (Gramin)","पीएम आवास योजना (ग्रामीण)","ಪಿಎಂ ಆವಾಸ್ ಯೋಜನೆ (ಗ್ರಾಮೀಣ)"],b:["Financial help to build a pucca house","पक्का घर बनाने के लिए आर्थिक सहायता","ಪಕ್ಕಾ ಮನೆ ಕಟ್ಟಲು ಆರ್ಥಿಕ ನೆರವು"],d:["aadhaar","bank","ration"],u:"https://pmayg.nic.in"},
+{id:"ujj",ic:"🔥",tags:["woman"],n:["PM Ujjwala Yojana","पीएम उज्ज्वला योजना","ಪಿಎಂ ಉಜ್ವಲ ಯೋಜನೆ"],b:["Free LPG gas connection for women from poor households","गरीब परिवार की महिलाओं को मुफ़्त एलपीजी कनेक्शन","ಬಡ ಕುಟುಂಬದ ಮಹಿಳೆಯರಿಗೆ ಉಚಿತ ಎಲ್‌ಪಿಜಿ ಸಂಪರ್ಕ"],d:["aadhaar","bank","ration","photo"],u:"https://pmuy.gov.in"},
+{id:"nrega",ic:"⛏️",tags:["labour"],n:["MGNREGA","मनरेगा","ಮನರೇಗಾ"],b:["100 days of guaranteed wage work for every rural household","हर ग्रामीण परिवार को 100 दिन के काम की गारंटी","ಪ್ರತಿ ಗ್ರಾಮೀಣ ಕುಟುಂಬಕ್ಕೆ 100 ದಿನಗಳ ಉದ್ಯೋಗ ಖಾತರಿ"],d:["aadhaar","bank","photo"],u:"https://nrega.nic.in"},
+{id:"ssy",ic:"👧",tags:["girl"],n:["Sukanya Samriddhi","सुकन्या समृद्धि","ಸುಕನ್ಯಾ ಸಮೃದ್ಧಿ"],b:["Higher-interest savings account for a girl under 10, for her studies and future","10 वर्ष से कम बेटी के लिए ऊँचे ब्याज वाला बचत खाता","10 ವರ್ಷದೊಳಗಿನ ಹೆಣ್ಣು ಮಗುವಿಗೆ ಹೆಚ್ಚಿನ ಬಡ್ಡಿಯ ಉಳಿತಾಯ ಖಾತೆ"],d:["birth","aadhaar","photo"],u:"https://www.indiapost.gov.in"},
+{id:"mudra",ic:"🏪",tags:["business"],n:["PM Mudra Yojana","पीएम मुद्रा योजना","ಪಿಎಂ ಮುದ್ರಾ ಯೋಜನೆ"],b:["Collateral-free loans for small businesses","छोटे व्यापार के लिए बिना गारंटी ऋण","ಸಣ್ಣ ವ್ಯಾಪಾರಕ್ಕೆ ಭದ್ರತೆ ಇಲ್ಲದ ಸಾಲ"],d:["aadhaar","bank","photo"],u:"https://www.mudra.org.in"},
+{id:"nsp",ic:"🎓",tags:["student"],n:["National Scholarship Portal","नेशनल स्कॉलरशिप पोर्टल","ನ್ಯಾಷನಲ್ ಸ್ಕಾಲರ್‌ಶಿಪ್ ಪೋರ್ಟಲ್"],b:["Scholarships for school and college students from poor families","गरीब परिवारों के स्कूल-कॉलेज विद्यार्थियों के लिए छात्रवृत्ति","ಬಡ ಕುಟುಂಬದ ಶಾಲೆ-ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ"],d:["aadhaar","bank","marks","income","photo"],u:"https://scholarships.gov.in"},
+{id:"vidya",ic:"📚",tags:["student"],n:["PM-Vidyalaxmi","पीएम-विद्यालक्ष्मी","ಪಿಎಂ-ವಿದ್ಯಾಲಕ್ಷ್ಮಿ"],b:["Education loans without collateral for higher studies","उच्च शिक्षा के लिए बिना गारंटी शिक्षा ऋण","ಉನ್ನತ ಶಿಕ್ಷಣಕ್ಕೆ ಭದ್ರತೆ ಇಲ್ಲದ ಶಿಕ್ಷಣ ಸಾಲ"],d:["aadhaar","bank","marks","income","photo"],u:"https://pmvidyalaxmi.co.in"},
+{id:"skill",ic:"🛠️",tags:["youth","student"],n:["Skill India (PMKVY)","स्किल इंडिया (पीएमकेवीवाई)","ಸ್ಕಿಲ್ ಇಂಡಿಯಾ (ಪಿಎಂಕೆವಿವೈ)"],b:["Free skill training with a certificate to find a job","नौकरी के लिए प्रमाणपत्र के साथ मुफ़्त कौशल प्रशिक्षण","ಉದ್ಯೋಗಕ್ಕಾಗಿ ಪ್ರಮಾಣಪತ್ರದೊಂದಿಗೆ ಉಚಿತ ಕೌಶಲ್ಯ ತರಬೇತಿ"],d:["aadhaar","bank","photo"],u:"https://www.msde.gov.in"},
+{id:"oap",ic:"👴",tags:["senior"],n:["Old Age Pension (NSAP)","वृद्धावस्था पेंशन (एनएसएपी)","ವೃದ್ಧಾಪ್ಯ ವೇತನ (ಎನ್‌ಎಸ್‌ಎಪಿ)"],b:["Monthly pension for poor senior citizens aged 60+","60 वर्ष+ गरीब बुज़ुर्गों को मासिक पेंशन","60+ ವರ್ಷದ ಬಡ ಹಿರಿಯರಿಗೆ ಮಾಸಿಕ ಪಿಂಚಣಿ"],d:["aadhaar","bank","ration","photo"],u:"http://www.nsap.nic.in/"},
+{id:"apy",ic:"🧓",tags:["money","senior","labour"],n:["Atal Pension Yojana","अटल पेंशन योजना","ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆ"],b:["Monthly pension of ₹1,000 to ₹5,000 after age 60 (join at 18–40)","60 वर्ष के बाद ₹1,000 से ₹5,000 मासिक पेंशन (18–40 वर्ष में जुड़ें)","60 ವರ್ಷದ ನಂತರ ತಿಂಗಳಿಗೆ ₹1,000–₹5,000 ಪಿಂಚಣಿ (18–40 ವಯಸ್ಸಿನಲ್ಲಿ ಸೇರಿ)"],d:["aadhaar","bank"],u:"https://jansuraksha.gov.in"},
+{id:"adip",ic:"♿",tags:["disabled"],n:["ADIP – Aids for Disabled","एडिप – दिव्यांगों के लिए उपकरण","ಎಡಿಐಪಿ – ದಿವ್ಯಾಂಗರಿಗೆ ಸಾಧನಗಳು"],b:["Free wheelchairs, hearing aids and other devices for persons with disability","दिव्यांगजनों को मुफ़्त व्हीलचेयर, श्रवण यंत्र आदि उपकरण","ದಿವ್ಯಾಂಗರಿಗೆ ಉಚಿತ ಗಾಲಿಕುರ್ಚಿ, ಶ್ರವಣ ಸಾಧನ ಮುಂತಾದ ಉಪಕರಣಗಳು"],d:["aadhaar","udid","income","photo"],u:"https://disabilityaffairs.gov.in"},
+{id:"pmmvy",ic:"🤰",tags:["mother","woman"],n:["PM Matru Vandana Yojana","पीएम मातृ वंदना योजना","ಪಿಎಂ ಮಾತೃ ವಂದನಾ ಯೋಜನೆ"],b:["₹5,000 in instalments for pregnant and nursing mothers (first child)","गर्भवती और स्तनपान कराने वाली माताओं को ₹5,000 किस्तों में (पहला बच्चा)","ಗರ್ಭಿಣಿ ಮತ್ತು ಹಾಲುಣಿಸುವ ತಾಯಂದಿರಿಗೆ ₹5,000 ಕಂತುಗಳಲ್ಲಿ (ಮೊದಲ ಮಗು)"],d:["aadhaar","bank","photo"],u:"https://pmmvy.wcd.gov.in"},
+{id:"pmsby",ic:"🛡️",tags:["money"],n:["PM Suraksha Bima Yojana","पीएम सुरक्षा बीमा योजना","ಪಿಎಂ ಸುರಕ್ಷಾ ಬಿಮಾ ಯೋಜನೆ"],b:["₹2 lakh accident insurance for only ₹20 a year","केवल ₹20 प्रति वर्ष में ₹2 लाख का दुर्घटना बीमा","ವರ್ಷಕ್ಕೆ ಕೇವಲ ₹20ಕ್ಕೆ ₹2 ಲಕ್ಷ ಅಪಘಾತ ವಿಮೆ"],d:["aadhaar","bank"],u:"https://jansuraksha.gov.in"},
+{id:"jdy",ic:"🏦",tags:["money"],n:["Jan Dhan Account","जन धन खाता","ಜನ ಧನ ಖಾತೆ"],b:["Zero-balance bank account with RuPay card and accident cover","रुपे कार्ड और दुर्घटना बीमा के साथ ज़ीरो बैलेंस बैंक खाता","ರೂಪೇ ಕಾರ್ಡ್ ಮತ್ತು ಅಪಘಾತ ವಿಮೆಯೊಂದಿಗೆ ಶೂನ್ಯ ಬ್ಯಾಲೆನ್ಸ್ ಖಾತೆ"],d:["aadhaar","photo"],u:"https://pmjdy.gov.in"},
+{id:"esh",ic:"🪪",tags:["labour"],n:["e-Shram Card","ई-श्रम कार्ड","ಇ-ಶ್ರಮ ಕಾರ್ಡ್"],b:["Free registration for unorganised workers with ₹2 lakh accident cover","असंगठित मज़दूरों का मुफ़्त पंजीकरण, ₹2 लाख दुर्घटना बीमा सहित","ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರಿಗೆ ₹2 ಲಕ್ಷ ಅಪಘಾತ ವಿಮೆಯೊಂದಿಗೆ ಉಚಿತ ನೋಂದಣಿ"],d:["aadhaar","bank"],u:"https://eshram.gov.in"},
+{id:"kcc",ic:"💳",tags:["farmer"],n:["Kisan Credit Card","किसान क्रेडिट कार्ड","ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್"],b:["Low-interest farm loans for seeds, fertiliser and equipment","बीज, खाद और उपकरण के लिए कम ब्याज पर कृषि ऋण","ಬೀಜ, ಗೊಬ್ಬರ ಮತ್ತು ಉಪಕರಣಗಳಿಗೆ ಕಡಿಮೆ ಬಡ್ಡಿಯ ಕೃಷಿ ಸಾಲ"],d:["aadhaar","bank","land","photo"],u:"https://pmkisan.gov.in"},
+{id:"sbm",ic:"🚽",tags:["house"],n:["Swachh Bharat (Gramin)","स्वच्छ भारत (ग्रामीण)","ಸ್ವಚ್ಛ ಭಾರತ (ಗ್ರಾಮೀಣ)"],b:["Support to build a toilet at home","घर में शौचालय बनाने के लिए सहायता","ಮನೆಯಲ್ಲಿ ಶೌಚಾಲಯ ಕಟ್ಟಲು ನೆರವು"],d:["aadhaar","bank"],u:"https://swachhbharatmission.gov.in"},
+{id:"jjm",ic:"🚰",tags:["house"],n:["Jal Jeevan Mission","जल जीवन मिशन","ಜಲ ಜೀವನ್ ಮಿಷನ್"],b:["Tap water connection for every rural home","हर ग्रामीण घर में नल से जल","ಪ್ರತಿ ಗ್ರಾಮೀಣ ಮನೆಗೆ ನಳ್ಳಿ ನೀರಿನ ಸಂಪರ್ಕ"],d:["aadhaar"],u:"https://jaljeevanmission.gov.in"}
+];
+var lg="",sel={},open=null,done={};
+try{lg=localStorage.getItem("lg")||"";done=JSON.parse(localStorage.getItem("done")||"{}")}catch(e){}
+function i(){return LI[lg]}
+function $(x){return document.getElementById(x)}
+function setLg(l){lg=l;try{localStorage.setItem("lg",l)}catch(e){}$("gate").classList.add("hide");render()}
+function tog(t){sel[t]=!sel[t];render()}
+function op(id){open=open===id?null:id;render()}
+function chk(k){done[k]=!done[k];try{localStorage.setItem("done",JSON.stringify(done))}catch(e){}render()}
+function speak(id){
+  var s=S.filter(function(x){return x.id===id})[0],k=i();
+  var t=s.n[k]+". "+s.b[k]+". "+T.docs[k]+": "+s.d.map(function(d){return D[d][k]}).join(", ");
+  if(!window.speechSynthesis)return;
+  speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang=VL[lg];u.rate=.85;speechSynthesis.speak(u)
+}
+function share(id){
+  var s=S.filter(function(x){return x.id===id})[0],k=i(),t="🌾 "+s.n[k]+" – "+s.b[k]+"\n"+s.u;
+  if(navigator.share){navigator.share({text:t}).catch(function(){cp(t)});return}
+  cp(t)
+}
+function cp(t){
+  var a=document.createElement("textarea");a.value=t;a.style.cssText="position:fixed;opacity:0";document.body.appendChild(a);a.select();
+  try{document.execCommand("copy")}catch(e){}
+  document.body.removeChild(a);var m=$("toast");m.textContent="✔ "+T.copied[i()];m.classList.remove("hide");setTimeout(function(){m.classList.add("hide")},2200)
+}
+function render(){
+  if(!lg){$("gate").classList.remove("hide");return}
+  var k=i();document.documentElement.lang=lg;
+  ["logo","h1","sub","scam","who","foot"].forEach(function(x){$(x).textContent=T[x][k]});
+  $("langs").innerHTML=Object.keys(LN).map(function(l){return '<button aria-pressed="'+(l===lg)+'" onclick="setLg(\''+l+'\')">'+LN[l]+'</button>'}).join("");
+  $("chips").innerHTML=TAGS.map(function(t){return '<button class="chip" aria-pressed="'+!!sel[t[0]]+'" onclick="tog(\''+t[0]+'\')"><span>'+t[1]+'</span>'+t[2][k]+'</button>'}).join("");
+  var any=Object.keys(sel).some(function(x){return sel[x]});
+  var L=S.filter(function(s){return !any||s.tags.some(function(t){return sel[t]})});
+  $("count").textContent=L.length+" "+T.found[k];
+  $("list").innerHTML=L.map(function(s){
+    var o=open===s.id,n=s.d.filter(function(d){return done[s.id+d]}).length;
+    var h='<article class="card"><button class="head" aria-expanded="'+o+'" onclick="op(\''+s.id+'\')"><div class="ic">'+s.ic+'</div><div><div class="nm">'+s.n[k]+'</div><div class="bn">'+s.b[k]+'</div></div></button>';
+    if(o){
+      h+='<div class="body"><h3>📄 '+T.docs[k]+' ('+n+'/'+s.d.length+' '+T.ready[k]+')</h3><div class="bar"><i style="width:'+(n/s.d.length*100)+'%"></i></div>';
+      h+=s.d.map(function(d){return '<label class="doc"><input type="checkbox" '+(done[s.id+d]?"checked":"")+' onchange="chk(\''+s.id+d+'\')">'+D[d][k]+'</label>'}).join("");
+      h+='<h3>📍 '+T.where[k]+'</h3><div>'+T.wtxt[k]+'</div><div class="bn" style="word-break:break-all">'+s.u+'</div><div class="acts"><button class="btn" onclick="speak(\''+s.id+'\')">🔊 '+T.listen[k]+'</button><button class="btn alt" onclick="share(\''+s.id+'\')">📋 '+T.copy[k]+'</button><a class="btn alt" href="'+s.u+'" target="_blank" rel="noopener">🌐 '+T.site[k]+'</a></div></div>';
+    }
+    return h+'</article>'
+  }).join("")
+}
+render();
+</script>
+</body>
+</html>
